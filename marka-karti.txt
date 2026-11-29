@@ -1,0 +1,5 @@
+Ana renk: #3E0F8D
+Yardımcı renk: #830000
+Arka plan rengi: #FEFAF3
+Başlık fontu: Space Grotesk 
+Yazı fontu: Monoton
